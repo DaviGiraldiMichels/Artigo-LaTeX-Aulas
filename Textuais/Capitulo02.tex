@@ -44,3 +44,16 @@ A suíte baseia-se na classe memoir, que da ao usuário controle total sobre o d
 O Latexmk é uma ferramenta que funcionando como um automatizador completo do processo de compilação. O seu principal objetivo é livrar o usuário da tarefa repetitiva de executar manualmente múltiplos comandos para atualizar referências, citações bibliográficas, sumários e índices textuais.
 
 Por padrão, quando um documento LaTeX possui citações ou links cruzados, o compilador precisa rodar comandos como pdflatex, bibtex e novamente pdflatex várias vezes para que todas as referências apareçam corretamente no documento final. O Latexmk resolve esse problema monitorando as dependências do projeto e calculando de forma inteligente o número exato de vezes que cada motor de compilação precisa ser executado.
+
+
+\section{Git}
+
+Criado em 2005 por Linus Torvalds, o mesmo criador do sistema operacional Linux, o git é um sistema de controle de versão. Na prática, ele funciona como uma máquina do tempo para projetos digitais, como códigos e textos em \LaTeX, ele registra cada alteração geita nos arquivosm quem realizou a mudança e quando ela aconteceu. Se um erro grave surgir após uma atualização, basta reverter o projeto para um estado anterior que funciona perfeitamente.
+
+Além de salvar diferentes versõesm, o git permite criar ramificações paralelas chamadas branches. Com elas, um programador pode testar uma ideia nova ou corrigir falhas em um ambiente isolado, sem correr o risco de quebrar o sistema principal que já está no ar. Quando tudo estiver pronto e testado, essas alterações são unidas ao código oficial de forma segura.
+
+\section{modularização}
+
+A modularização é a prática de dividir um sistema, projeto ou problema complexo em partes menores, independentes e organizadas chamadas de módulos, em que cada unidade cumpre uma função específica e bem definida. Essa abordagem facilita a compreensão do todo, permite reutilizar partes em outros contextos, simplifica a manutenção e possibilita que diferentes pessoas trabalhem simultaneamente em partes distintas sem interferir uma nas outras.
+
+No \LaTeX, a modularização consiste em facilitar um documento extenso em vários arquivos .tex menores e especializados, em vez de concentrar todo o conteúdo e as configurações em um único arquivo gigante. Nesse modelo, cria-se um arquivo principal, geralmente chamado main.tex, responsável apenas por reunir as configurações iniciais do preâmbulo e importar os demais arquivos, que ficam organizados por capítulos, seções, tebelas ou listas de referências.
