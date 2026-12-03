@@ -20,7 +20,7 @@ Para fazer a criação de um footnote no \LaTeX, basta usar o comando \textbacks
 
 \section{Ambiente Matemático}
 
-O ambiente matemático no \LaTeX\ é um conjunto de regras e comandos especiais usados para formatar símbolos, equações, frações, matrizes e expressões matemáticas com alta qualidade tipográfica. Quando você digita matemática nesse modo, o \LaTeX\ ajusta automaticamente o espaçamento, o tamanho das fontes e os símbolos.
+O ambiente matemático no \LaTeX\ é um conjunto de regras e comandos especiais usados para formatar símbolos, equações, frações, matrizes e expressões matemáticas com alta qualidade tipográfica \cite{mittelbach2004latex}. Quando você digita matemática nesse modo, o \LaTeX\ ajusta automaticamente o espaçamento, o tamanho das fontes e os símbolos.
 
 Existem duas formas principais de inserir expressões matemáticas no \LaTeX: o método inline e o método display. O método inline é usado para colocar fórmulas matemáticas pequenas no meio de uma linha de texto; para usar esse método, iniciamos o ambiente colocando o símbolo \$ antes e depois da expressão. Já o método display é utilizado para expressões mais complexas. Quando escrevemos uma expressão matemática com o método display, o \LaTeX\ cria uma nova linha e centraliza a expressão. Para criar um ambiente display, utilizamos o comando \textbackslash begin\{equation\} no começo da expressão e \textbackslash end\{equation\} no final.
 
@@ -35,7 +35,7 @@ Em vez de quebrar uma imagem ao meio ou deixar um grande espaço em branco no fi
 As referências cruzadas no \LaTeX\ servem para você citar elementos do seu documento, como seções, imagens, tabelas e equações, de forma totalmente automatizada. A maior vantagem é que, se você mudar a ordem dos capítulos ou adicionar novas figuras, o \LaTeX\ atualiza todos os números no texto sozinho, evitando erros manuais. Para criar as referências, basta utilizar o \textbackslash label\{NomeDoLabel\} e, quando for citar no texto, utilizar o comando \textbackslash ref\{NomeDoLabel\}.
 
 \section{abnTeX2}
-O abnTeX2 é uma suíte de customização para o ecossistema \LaTeX\ projetada para automatizar a formatação de documentos acadêmicos de acordo com as normas da ABNT (Associação Brasileira de Normas Técnicas). Ele funciona como uma evolução do pacote original abnTeX.
+O abnTeX2 é uma suíte de customização para o ecossistema \LaTeX\ projetada para automatizar a formatação de documentos acadêmicos de acordo com as normas da ABNT (Associação Brasileira de Normas Técnicas) \cite{abnt2011nbr14724}. Ele funciona como uma evolução do pacote original abnTeX.
 A suíte baseia-se na classe \texttt{memoir}, que dá ao usuário controle total sobre o design e a tipografia do documento, sem precisar carregar vários pacotes adicionais. Ela engloba uma classe principal (\texttt{abntex2.cls}), pacotes específicos para a formatação de citações e referências bibliográficas (\texttt{abntex2cite}), além de uma vasta coleção de modelos de documentos e arquivos exemplares.
 
 \section{Latexmk}
