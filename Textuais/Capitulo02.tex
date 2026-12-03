@@ -2,58 +2,57 @@
 
 
 \chapter{Fundamentação Teórica}
-\lipsum[1-3]
 
-\section{O Paradigma LaTex}
-O paradigma Latex baseia-se no conceito de entre conteúdo e formatação. Ao contrario de software como o Microsoft Word que utilizam sistemas de WYSIWYG (What Tou See Is What You Get), cuja tradução significa "O que você vê é o que você obtém", isso significa que o conteúdo editado na tela aparece de forma idêntica ao seu resultado final, seja na impressão ou publicado em um site. 
+\section{O Paradigma \LaTeX}
+O paradigma \LaTeX\ baseia-se no conceito de separação entre conteúdo e formatação. Ao contrário de softwares como o Microsoft Word, que utilizam sistemas de WYSIWYG (\textit{What You See Is What You Get}), cuja tradução significa ``O que você vê é o que você obtém'', o conteúdo editado na tela aparece de forma idêntica ao seu resultado final, seja na impressão ou publicado em um site.
 
-Já o \LaTeX utiliza a filosofia WYSIWYM (What You See Is What You Mean), cuja tradução é "O que você vê é o que você quer dizer", isso significa que o usuário foca na estrutura e no significado do conteúdo, estruturando títulos, seções e equações por meio de comandos, e deixa a cargo do \LaTeX a tarefa de tipografar e diagramar o documento final automaticamente.
+Já o \LaTeX\ utiliza a filosofia WYSIWYM (\textit{What You See Is What You Mean}), cuja tradução é ``O que você vê é o que você quer dizer''. Isso significa que o usuário foca na estrutura e no significado do conteúdo, organizando títulos, seções e equações por meio de comandos, e deixa a cargo do \LaTeX\ a tarefa de tipografar e diagramar o documento final automaticamente \cite{lamport1994latex}.
 
 
 \section{Lorem Ipsum}
 
-O Lorem Ipsim em design gráfico e editoração é um texto em latim de uma passagem embaralhada de De filosofia latina escrita em 45 a.C. Esse texto é utilizado na produção gráfica para preencher espaços em publicações para textar e ajustar aspectos visuais, como layout, tipografia, formatação, antes de utilizar conteúdo real. Também é utilizado em catálogos tipográficos, para demonstrar textos e títulos escritos com uma fonte tipográfica.
+O Lorem Ipsum, em design gráfico e editoração, é um texto em latim retirado de uma passagem embaralhada de \textit{De finibus bonorum et malorum}, escrita em 45 a.C. Esse texto é utilizado na produção gráfica para preencher espaços em publicações para testar e ajustar aspectos visuais, como layout, tipografia e formatação, antes de utilizar conteúdo real. Também é utilizado em catálogos tipográficos para demonstrar textos e títulos escritos com uma fonte específica.
 
 \section{Footnote}
 
-O footnote (que significa nota de rodapé, em português) é uma ferramenta usada em textos para adicionar uma informação extra sem atrapalhar a leitura principal. Muito utilizado em livros para explicar algumas palavras, quando você está lendo um livro e, de repente, aparece um numerozinho menor lá no alto de uma palavra assim¹. Se você olhar para a parte mais baixa daquela mesma página, o rodapé, o mesmo número vai estar lá com uma explicação sobre aquela palavra. Isso é um footnote.
-Para fazer a criação de um footnote no \LaTeX basta usar o comando \textbackslash footnote\{\} do lado da palavra que vai ter o footnote, e dentro das chaves colocar a explicação que vai estar escrito do no rodapé da página
+O footnote (que significa nota de rodapé, em português) é uma ferramenta usada em textos para adicionar uma informação extra sem atrapalhar a leitura principal. É muito utilizado em livros para explicar algumas palavras: quando você está lendo um livro e, de repente, aparece um numerozinho menor lá no alto de uma palavra assim$^1$, se você olhar para a parte mais baixa daquela mesma página, o rodapé, o mesmo número vai estar lá com uma explicação sobre aquela palavra. Isso é um footnote.
+Para fazer a criação de um footnote no \LaTeX, basta usar o comando \textbackslash footnote\{\} do lado da palavra que vai ter a nota, e dentro das chaves colocar a explicação que vai estar escrita no rodapé da página.
 
 \section{Ambiente Matemático}
 
-O ambiente matemático no \LaTeX é um conjunto de regras e comandos especiais usados para formatar símbolos, equações, frações, matrizes e expressões matemáticas com alta qualidade tipográfica. Quando você digita matemática nesse modo, o \LaTeX ajusta automaticamente o espaçamento, o tamanho das fontes e os símbolos.
+O ambiente matemático no \LaTeX\ é um conjunto de regras e comandos especiais usados para formatar símbolos, equações, frações, matrizes e expressões matemáticas com alta qualidade tipográfica. Quando você digita matemática nesse modo, o \LaTeX\ ajusta automaticamente o espaçamento, o tamanho das fontes e os símbolos.
 
-Existe duas formas principais de inserir formas matemáticas no \LaTeX, o método inline e o método dysplay. O método inline é usado para colocar formulas matemáticas pequenas no meio de uma linha de texto, para usar esse método iniciamos o ambiente virtual colocando o símbulo \$ antes e depois da expressão. Já o método display é utilizado para expressões mais complexas, quando escrevemos uma expressão matemática com o método display o \LaTeX cria uma nova linha e centraliza a expressão. Para criar um ambiente display utiliamos o comando \textbackslash begin\{equation\} no começo da expressão e \textbackslash end\{equation\} 
+Existem duas formas principais de inserir expressões matemáticas no \LaTeX: o método inline e o método display. O método inline é usado para colocar fórmulas matemáticas pequenas no meio de uma linha de texto; para usar esse método, iniciamos o ambiente colocando o símbolo \$ antes e depois da expressão. Já o método display é utilizado para expressões mais complexas. Quando escrevemos uma expressão matemática com o método display, o \LaTeX\ cria uma nova linha e centraliza a expressão. Para criar um ambiente display, utilizamos o comando \textbackslash begin\{equation\} no começo da expressão e \textbackslash end\{equation\} no final.
 
 
 \section{Ambientes Flutuantes}
 
-No LaTeX, um ambiente flutuante é um bloco de conteúdo, geralmente usado para figuras ou tabelas, que o LaTeX reposiciona automaticamente para otimizar a paginação do documento.
-Em vez de quebrar uma imagem ao meio ou deixar um grande espaço em branco no final de uma página, o LaTeX "flutua" esse bloco para o local mais adequado visualmente, como o topo da página atual, a próxima página ou uma página dedicada apenas a elementos visuais.
+No \LaTeX, um ambiente flutuante é um bloco de conteúdo, geralmente usado para figuras ou tabelas, que o \LaTeX\ reposiciona automaticamente para otimizar a paginação do documento.
+Em vez de quebrar uma imagem ao meio ou deixar um grande espaço em branco no final de uma página, o \LaTeX\ ``flutua'' esse bloco para o local mais adequado visualmente, como o topo da página atual, a próxima página ou uma página dedicada apenas a elementos visuais.
 
 \section{Referências Cruzadas}
 
-As referências cruzadas no LaTeX servem para você citar elementos do seu documento, como seções, imagens, tabelas e equações de forma totalmente automatizada. A maior vantagem é que, se você mudar a ordem dos capítulos ou adicionar novas figuras, o LaTeX atualiza todos os números no texto sozinho, evitando erros manuais. Para criar as referências basta utilizar o \textbackslash label\{NomeDoLabel\} e quando for citar no texto basta utilizar o comando \textbackslash ref\{NomeDoLabel\}
+As referências cruzadas no \LaTeX\ servem para você citar elementos do seu documento, como seções, imagens, tabelas e equações, de forma totalmente automatizada. A maior vantagem é que, se você mudar a ordem dos capítulos ou adicionar novas figuras, o \LaTeX\ atualiza todos os números no texto sozinho, evitando erros manuais. Para criar as referências, basta utilizar o \textbackslash label\{NomeDoLabel\} e, quando for citar no texto, utilizar o comando \textbackslash ref\{NomeDoLabel\}.
 
 \section{abnTeX2}
-O abnTeX2 é uma suíte de customização para o ecossistema \LaTeX projetada para automatizar a formatação de documentos acadêmicos de acordo com as normas da ABNT (Associação Brasileira de Normas Técnicas). Ele funciona como uma evolução do pacote original abnTeX 
-A suíte baseia-se na classe memoir, que da ao usuário controle total sobre o design e a tipografia do documento, sem precisar carregar vários pacotes adicionais, e engloba uma classe principal abntex2.cls, pacotes específicos para a formatação de citações e referências bibliográficas abntex2cite, além de uma vasta coleção de modelos de documentos e arquivos exemplares.
+O abnTeX2 é uma suíte de customização para o ecossistema \LaTeX\ projetada para automatizar a formatação de documentos acadêmicos de acordo com as normas da ABNT (Associação Brasileira de Normas Técnicas). Ele funciona como uma evolução do pacote original abnTeX.
+A suíte baseia-se na classe \texttt{memoir}, que dá ao usuário controle total sobre o design e a tipografia do documento, sem precisar carregar vários pacotes adicionais. Ela engloba uma classe principal (\texttt{abntex2.cls}), pacotes específicos para a formatação de citações e referências bibliográficas (\texttt{abntex2cite}), além de uma vasta coleção de modelos de documentos e arquivos exemplares.
 
 \section{Latexmk}
 
-O Latexmk é uma ferramenta que funcionando como um automatizador completo do processo de compilação. O seu principal objetivo é livrar o usuário da tarefa repetitiva de executar manualmente múltiplos comandos para atualizar referências, citações bibliográficas, sumários e índices textuais.
+O Latexmk é uma ferramenta que funciona como um automatizador completo do processo de compilação. O seu principal objetivo é livrar o usuário da tarefa repetitiva de executar manualmente múltiplos comandos para atualizar referências, citações bibliográficas, sumários e índices textuais.
 
-Por padrão, quando um documento LaTeX possui citações ou links cruzados, o compilador precisa rodar comandos como pdflatex, bibtex e novamente pdflatex várias vezes para que todas as referências apareçam corretamente no documento final. O Latexmk resolve esse problema monitorando as dependências do projeto e calculando de forma inteligente o número exato de vezes que cada motor de compilação precisa ser executado.
+Por padrão, quando um documento \LaTeX\ possui citações ou referências cruzadas, o compilador precisa rodar comandos como \texttt{pdflatex}, \texttt{bibtex} e novamente \texttt{pdflatex} várias vezes para que todas as referências apareçam corretamente no documento final. O Latexmk resolve esse problema monitorando as dependências do projeto e calculando de forma inteligente o número exato de vezes que cada motor de compilação precisa ser executado.
 
 
 \section{Git}
 
-Criado em 2005 por Linus Torvalds, o mesmo criador do sistema operacional Linux, o git é um sistema de controle de versão. Na prática, ele funciona como uma máquina do tempo para projetos digitais, como códigos e textos em \LaTeX, ele registra cada alteração geita nos arquivosm quem realizou a mudança e quando ela aconteceu. Se um erro grave surgir após uma atualização, basta reverter o projeto para um estado anterior que funciona perfeitamente.
+Criado em 2005 por Linus Torvalds, o mesmo criador do sistema operacional Linux, o Git é um sistema de controle de versão. Na prática, ele funciona como uma máquina do tempo para projetos digitais, como códigos e textos em \LaTeX: ele registra cada alteração feita nos arquivos, quem realizou a mudança e quando ela aconteceu \cite{chacon2014progit}. Se um erro grave surgir após uma atualização, basta reverter o projeto para um estado anterior que funciona perfeitamente.
 
-Além de salvar diferentes versõesm, o git permite criar ramificações paralelas chamadas branches. Com elas, um programador pode testar uma ideia nova ou corrigir falhas em um ambiente isolado, sem correr o risco de quebrar o sistema principal que já está no ar. Quando tudo estiver pronto e testado, essas alterações são unidas ao código oficial de forma segura.
+Além de salvar diferentes versões, o Git permite criar ramificações paralelas chamadas \textit{branches}. Com elas, um programador pode testar uma ideia nova ou corrigir falhas em um ambiente isolado, sem correr o risco de quebrar o sistema principal que já está no ar. Quando tudo estiver pronto e testado, essas alterações são unidas ao código oficial de forma segura.
 
-\section{modularização}
+\section{Modularização}
 
-A modularização é a prática de dividir um sistema, projeto ou problema complexo em partes menores, independentes e organizadas chamadas de módulos, em que cada unidade cumpre uma função específica e bem definida. Essa abordagem facilita a compreensão do todo, permite reutilizar partes em outros contextos, simplifica a manutenção e possibilita que diferentes pessoas trabalhem simultaneamente em partes distintas sem interferir uma nas outras.
+A modularização é a prática de dividir um sistema, projeto ou problema complexo em partes menores, independentes e organizadas chamadas de módulos, em que cada unidade cumpre uma função específica e bem definida. Essa abordagem facilita a compreensão do todo, permite reutilizar partes em outros contextos, simplifica a manutenção e possibilita que diferentes pessoas trabalhem simultaneamente em partes distintas sem interferir umas nas outras.
 
-No \LaTeX, a modularização consiste em facilitar um documento extenso em vários arquivos .tex menores e especializados, em vez de concentrar todo o conteúdo e as configurações em um único arquivo gigante. Nesse modelo, cria-se um arquivo principal, geralmente chamado main.tex, responsável apenas por reunir as configurações iniciais do preâmbulo e importar os demais arquivos, que ficam organizados por capítulos, seções, tebelas ou listas de referências.
+No \LaTeX, a modularização consiste em dividir um documento extenso em vários arquivos \texttt{.tex} menores e especializados, em vez de concentrar todo o conteúdo e as configurações em um único arquivo gigante. Nesse modelo, cria-se um arquivo principal, geralmente chamado \texttt{main.tex}, responsável apenas por reunir as configurações iniciais do preâmbulo e importar os demais arquivos, que ficam organizados por capítulos, seções, tabelas ou listas de referências.
